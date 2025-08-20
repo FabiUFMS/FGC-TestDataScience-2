@@ -1,0 +1,18 @@
+site_name: FGC-TestDataScience-2
+nav:
+  - Home: index.md
+  - Functions:
+      - config.py: Functions/config.md
+      - features.py: Functions/features.md
+      - train_predict.py: Functions/train_predict.md
+theme:
+  name: material  
+
+
+markdown_extensions:
+  - pymdownx.highlight:
+      linenums: false
+      anchor_linenums: false
+      use_pygments: true
+      auto_title: false   
+  - pymdownx.superfences
